@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "edition": "public",
-  "version": "2.1.1",
-  "url": "https://github.com/Seondeng/Digimon/releases/download/v2.1.1/Seondaeng_Digimon.exe",
-  "size": 147339776,
-  "sha256": "968977b6543fa015584fd0b5ddced43b76c02da589c7d913502da3d9008475d3"
+  "version": "2.1.2",
+  "url": "https://github.com/Seondeng/Digimon/releases/download/v2.1.2/Seondaeng_Digimon.exe",
+  "size": 147340800,
+  "sha256": "a181cc982e6caffbb083e43ce00301f9f2bc79234a1e461761383ecebb57febb"
 }
